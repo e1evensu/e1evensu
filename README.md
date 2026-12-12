@@ -4,17 +4,22 @@
 
 **Security Researcher · AI × Offensive Security**
 
-📫 su@suuuuai.space
+[su@suuuuai.space](mailto:su@suuuuai.space)
 
 </div>
 
----
+> 世界提供证据，模型赋予解释，机制组织计算，独立观测裁决结果。历史可以被重新理解，但不能被重新发明。
 
-## 关于
-
-做 AI 与攻击性安全：自主渗透 Agent、Agent 运行时、代码审计（Java / Go / PHP）。
+我做安全研究和代码审计（Java / Go / PHP），也在研究 Agent 如何在长任务中探索、记忆和修正判断。
 
 ## 在做什么
 
-- **horizon** — 长任务安全探索 Agent 运行时（TypeScript / Pi SDK）。围绕真实证据采集、HTTP 流量差分与指纹识别、条件化认识演进（Frame / Claim / Gap）和子会话协作构建，接入 Terminal-Bench / Harbor 与安全评估赛事扩展。
-- **loom（织序）** — 面向工具与 Agent 的语义数据基座（Go / React / PostgreSQL / Kafka）。将原始材料（CAS）、Case、命题、证据定位与评估沉淀为可追溯版本，统一调度直接模型分析、Pi 工具补查（`web_fetch` / `git`）与定时情报触发（Scheduler）。
+- **Soma** · 从 Horizon 演化而来的 Agent 运行时。模型选择探索路径，运行时保存原始记录，独立验证器检查交付结果。
+- **Loom（织序）** · 把安全研究中的结论和证据关联起来。复核一条结论时，可以追溯到具体的材料、版本和原文位置。
+- **Crucible（熔炉）** · 用同一组任务对比 Agent 的不同版本，逐项检查哪些问题得到了解决，哪些原本能做对的任务又做错了。
+
+## 最近在想
+
+**Agent 怎么知道自己忘了什么，又该在什么时候回看原始记录？**
+
+两次测试的摘要都写着「3 项通过」。问「这次通过了几项」，摘要就够了。换成「上次通过的那 3 项，这次都还通过吗」，就得回到原始报告，逐项核对测试名称和结果。
